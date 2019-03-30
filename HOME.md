@@ -1,6 +1,6 @@
 <p align="center">
     <a href="https://github.com/AbhishekMali21">
-        <img height=105 src="https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/blob/master/VTU.jpg">
+        <img height=105 src="https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/blob/master/VTU.JPG">
     </a>
     <br>ONE PLATFORM FOR ALL CSE/ISE LAB SOLUTIONS OF VTU<br>(SCHEMES INCLUDED ARE +2015 +2017 +2018)<br>
 </p>
@@ -9,7 +9,7 @@
 
 ## AUTHOR: :racehorse: [AbhishekMali21](https://github.com/AbhishekMali21) :racehorse:
 
-|<h3>👉 2nd SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
+|<h3>👉 1st / 2nd SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
 |[COMPUTER PROGRAMMING LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/cpl-lab)|[LINK](https://github.com/AbhishekMali21/COMPUTER-PROGRAMMING-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1Cy8vO_ZRLP9pDCAgOiyicYDV2DIqBtHw/view?usp=sharing)|
 
