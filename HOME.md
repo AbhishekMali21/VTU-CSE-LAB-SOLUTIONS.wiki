@@ -11,7 +11,7 @@
 
 |<h3>👉 1st / 2nd SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
-|[COMPUTER PROGRAMMING LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/cpl-lab)|[LINK](https://github.com/AbhishekMali21/COMPUTER-PROGRAMMING-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1Cy8vO_ZRLP9pDCAgOiyicYDV2DIqBtHw/view?usp=sharing)|
+|[COMPUTER PROGRAMMING LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/cpl-lab)|[LINK](https://github.com/AbhishekMali21/COMPUTER-PROGRAMMING-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1GriUkTVXsjVWQM8oJW9Z4_Jy8fl18B9l/view?usp=sharing)|
 
 |<h3>👉 3rd SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
