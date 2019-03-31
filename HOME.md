@@ -19,13 +19,13 @@
 
 |<h3>👉 4th SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
-|[DESIGN AND ANALYSIS OF ALGORITHM LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/daa-lab)|[LINK](https://github.com/AbhishekMali21/DESIGN-AND-ANALYSIS-OF-ALGORITHM-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1rfCwDaMVMZYKlC7GRvNNLFprz_GXyc1n/view?usp=sharing)|
+|[DESIGN AND ANALYSIS OF ALGORITHM LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/daa-lab)|[LINK](https://github.com/AbhishekMali21/DESIGN-AND-ANALYSIS-OF-ALGORITHM-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1ptKBIHycFvEahhE9c7Cj7SsSyJRCBQhG/view?usp=sharing)|
 |[MICROPROCESSOR AND MICROCONTROLLER LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/mm-lab)|[LINK](https://github.com/AbhishekMali21/MICROPROCESSOR-AND-MICROCONTROLLER-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1-0qmnilLjDgbXEIOrz6EApi0Ii6fo3GS/view?usp=sharing)|
   
 |<h3>👉 5th SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
-|[COMPUTER NETWORK LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/cn-lab)|[LINK](https://github.com/AbhishekMali21/COMPUTER-NETWORK-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1uVRXBRb2V6A2NezNIXMq8cbdofyJXsyK/view?usp=sharing)|
-|[DBMS LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/dbms-lab)|[LINK](https://github.com/AbhishekMali21/DBMS-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1KSNIJiUh3XntHEcDulI860bJp1ecyr9V/view?usp=sharing)|
+|[COMPUTER NETWORK LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/cn-lab)|[LINK](https://github.com/AbhishekMali21/COMPUTER-NETWORK-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1cNQRRDtUdl7AHQ700LUCSb_1rCaaJWAD/view?usp=sharing)|
+|[DBMS LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/dbms-lab)|[LINK](https://github.com/AbhishekMali21/DBMS-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/13fSKBMaPhf6JAMcxDj3HKn0jRNFE1sYe/view?usp=sharing)|
   
 |<h3>👉 6th SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
