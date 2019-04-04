@@ -29,8 +29,9 @@
   
 |<h3>👉 6th SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
-|[SYSTEM SOFTWARE AND OPERATING SYSTEM LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/ss-lab)|LINK|PDF|
+|[SYSTEM SOFTWARE AND OPERATING SYSTEM LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/ss-lab)|LINK|[PDF](https://drive.google.com/file/d/1kF27NoYu52YkmpzNcAojLQ676RpFyCve/view?usp=sharing)|
 |[COMPUTER GRAPHICS LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/cg-lab)|[LINK](https://github.com/AbhishekMali21/COMPUTER-GRAPHICS-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/16SqFb5DTyygvn4HfOjhoxam5UOQlO4m7/view?usp=sharing)|
+|[CG ALTERNATIVE SOLUTIONS](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/cg-lab)|[LINK](https://github.com/AbhishekMali21/COMPUTER-GRAPHICS-LABORATORY-ALTERNATIVE-SOLUTIONS/archive/master.zip)|[PDF](https://drive.google.com/file/d/1QA0lHxtUeX4LpCgyC6gES-PGgqwOLaEw/view?usp=sharing)|
   
 |<h3>👉 7th SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
