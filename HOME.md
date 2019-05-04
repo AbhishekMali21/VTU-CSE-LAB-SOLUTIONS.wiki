@@ -35,5 +35,5 @@
   
 |<h3>👉 7th SEM<h3>|DOWNLOAD CODE FILES|DOWNLOAD PDF|
 |:----------------------:|:----------------------:|:----------------------:|
-|[MACHINE LEARNING LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONSwiki/ml-lab)|[LINK](https://github.com/AbhishekMali21/MACHINE-LEARNING-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1Ku--XcyqlizuXYU53jwBm6z36QeDRCnO/view?usp=sharing)|
+|[MACHINE LEARNING LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/ml-lab)|[LINK](https://github.com/AbhishekMali21/MACHINE-LEARNING-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1Ku--XcyqlizuXYU53jwBm6z36QeDRCnO/view?usp=sharing)|
 |[WEB TECHNOLOGY LABORATORY](https://github.com/AbhishekMali21/VTU-CSE-LAB-SOLUTIONS/wiki/wt-lab)|[LINK](https://github.com/AbhishekMali21/WEB-TECHNOLOGY-LABORATORY/archive/master.zip)|[PDF](https://drive.google.com/file/d/1RlQefpO6-gPQxcovah_VmQGggo4sXfaB/view?usp=sharing)|
